@@ -1,0 +1,41 @@
+name: Site - mobile helpers (no sideways drag, back-to-top, back button, install app)
+# Uploads the helper files, then adds one stylesheet + one script tag to every live page
+# in place (so nothing else on the live pages is overwritten). Safe to run again: pages
+# that already have the tags are skipped. Backs up all live html first.
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'site/mobile/**'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ftech-site-deploy
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Upload helpers and patch live pages
+        env:
+          SSH_PASS: ${{ secrets.SSH_PASS }}
+        run: |
+          sudo apt-get install -y sshpass >/dev/null
+          OPTS="-o StrictHostKeyChecking=no -o UserKnownHostsFile=/dev/null"
+          R=u114546712@145.79.209.26
+          ROOT=/home/u114546712/domains/ftech.co.in/public_html
+          STAMP=$(date +%Y%m%d-%H%M%S)
+          sshpass -p "$SSH_PASS" ssh $OPTS -p 65002 $R "mkdir -p /home/u114546712/backups/ftech && cd $ROOT && tar czf /home/u114546712/backups/ftech/html-before-mobile-$STAMP.tgz \$(find . -name '*.html')"
+          for f in ft-mobile.css ft-mobile.js sw.js manifest.webmanifest icon-192.png icon-512.png; do
+            sshpass -p "$SSH_PASS" scp $OPTS -P 65002 site/mobile/$f $R:$ROOT/$f
+          done
+          mkdir -p work
+          sshpass -p "$SSH_PASS" ssh $OPTS -p 65002 $R "cd $ROOT && tar cz \$(find . -name '*.html')" | tar xz -C work
+          python3 site/mobile/patch.py work
+          tar cz -C work . | sshpass -p "$SSH_PASS" ssh $OPTS -p 65002 $R "cd $ROOT && tar xz"
+          echo "Done. Backup: backups/ftech/html-before-mobile-$STAMP.tgz"

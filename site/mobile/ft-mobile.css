@@ -1,0 +1,16 @@
+/* FortuneTech mobile helpers: no sideways drag, back-to-top, back link, install link */
+html,body{max-width:100%;overflow-x:clip}
+@supports not (overflow-x:clip){html{overflow-x:hidden}}
+img,video,svg{max-width:100%}
+.foot{flex-wrap:wrap}
+.foot>div{display:flex;flex-wrap:wrap;gap:.3rem 1rem}
+.foot>div a{margin-left:0!important}
+.ft-back{max-width:1120px;margin:0 auto;padding:.7rem 1.25rem 0}
+.ft-back a{display:inline-flex;align-items:center;gap:6px;color:#0F766E;font:600 .9rem/1 Inter,system-ui,sans-serif;text-decoration:none;padding:9px 14px 9px 10px;border-radius:999px;background:#E2F0EC}
+.ft-back a:active{background:#d3e9e3}
+.ft-top{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom));width:46px;height:46px;border-radius:50%;border:0;background:#0F766E;color:#fff;box-shadow:0 8px 22px -6px rgba(21,36,44,.45);display:grid;place-items:center;cursor:pointer;opacity:0;transform:translateY(12px);pointer-events:none;transition:opacity .25s,transform .25s;z-index:60;-webkit-tap-highlight-color:transparent}
+.ft-top.show{opacity:1;transform:none;pointer-events:auto}
+.ft-top svg{width:22px;height:22px;stroke:#fff;fill:none;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+.ft-install{background:none;border:0;font:inherit;color:inherit;cursor:pointer;padding:0;text-decoration:underline}
+.ft-toast{position:fixed;left:16px;right:16px;bottom:calc(76px + env(safe-area-inset-bottom));max-width:420px;margin:0 auto;background:#15242C;color:#fff;padding:14px 16px;border-radius:14px;font:500 .9rem/1.45 Inter,system-ui,sans-serif;z-index:70;box-shadow:0 12px 30px -10px rgba(0,0,0,.5)}
+@media (prefers-reduced-motion:reduce){.ft-top{transition:none}}
