@@ -27,25 +27,35 @@
   function onScroll(){if(tick)return;tick=true;requestAnimationFrame(function(){top.classList.toggle('show',w.scrollY>500);tick=false})}
   w.addEventListener('scroll',onScroll,{passive:true});onScroll();
 
-  // 3. Install as app (home-screen icon)
+  // 3. Install as app: one slim dismissible bar (shown once), plus a footer link
   var standalone=(w.matchMedia&&w.matchMedia('(display-mode: standalone)').matches)||w.navigator.standalone;
   var ios=/iphone|ipad|ipod/i.test(navigator.userAgent);
-  var deferred=null;
-  function toast(msg){var t=d.createElement('div');t.className='ft-toast';t.textContent=msg;d.body.appendChild(t);setTimeout(function(){t.remove()},7000)}
+  var deferred=null,bar2=null;
+  function seen(){try{return localStorage.getItem('ft-install-dismissed')==='1'}catch(x){return false}}
+  function dismiss(){try{localStorage.setItem('ft-install-dismissed','1')}catch(x){}if(bar2){bar2.remove();bar2=null}}
+  function toast(msg){var t=d.createElement('div');t.className='ft-toast';t.textContent=msg;d.body.appendChild(t);setTimeout(function(){t.remove()},8000)}
+  function doInstall(){
+    if(deferred){deferred.prompt();deferred.userChoice.then(function(){deferred=null;dismiss()})}
+    else if(ios){toast('In Safari: tap the Share button, then “Add to Home Screen”. (This will not work inside Google or Instagram in-app browsers; open in Safari first.)')}
+    else{toast('Open your browser menu and choose “Install app” or “Add to Home screen”.')}
+  }
+  function showBar(){
+    if(standalone||seen()||bar2||(!deferred&&!ios))return;
+    bar2=d.createElement('div');bar2.className='ft-bar';
+    bar2.innerHTML='<img src="/icon-192.png" alt="" width="40" height="40"><span>Add FortuneTech to your home screen</span><button type="button" class="ft-bar-go">Add</button><button type="button" class="ft-bar-x" aria-label="Dismiss">×</button>';
+    bar2.querySelector('.ft-bar-go').addEventListener('click',doInstall);
+    bar2.querySelector('.ft-bar-x').addEventListener('click',dismiss);
+    d.body.appendChild(bar2);
+  }
   function addLink(){
     if(standalone||d.querySelector('.ft-install'))return;
     var f=d.querySelector('footer .foot>div:last-child');if(!f)return;
     var b=d.createElement('button');b.type='button';b.className='ft-install';b.textContent='Install app';
-    b.addEventListener('click',function(){
-      if(deferred){deferred.prompt();deferred.userChoice.then(function(){deferred=null;b.remove()})}
-      else if(ios){toast('On iPhone: tap the Share button, then “Add to Home Screen”.')}
-      else{toast('Open your browser menu and choose “Install app” or “Add to Home screen”.')}
-    });
-    f.appendChild(b);
+    b.addEventListener('click',doInstall);f.appendChild(b);
   }
-  w.addEventListener('beforeinstallprompt',function(e){e.preventDefault();deferred=e;addLink()});
-  w.addEventListener('appinstalled',function(){var b=d.querySelector('.ft-install');if(b)b.remove()});
-  if(ios)addLink();
+  w.addEventListener('beforeinstallprompt',function(e){e.preventDefault();deferred=e;addLink();setTimeout(showBar,8000)});
+  w.addEventListener('appinstalled',function(){dismiss();var b=d.querySelector('.ft-install');if(b)b.remove()});
+  if(ios){addLink();setTimeout(showBar,8000)}
 
   // 4. Service worker (makes the site installable)
   if('serviceWorker' in navigator){w.addEventListener('load',function(){navigator.serviceWorker.register('/sw.js').catch(function(){})})}
