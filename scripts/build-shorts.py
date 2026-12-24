@@ -98,6 +98,7 @@ def main():
     data = OUT / "data.json"
     old = json.loads(data.read_text(encoding="utf-8")) if data.exists() else []
     new = [] if "--offline" in sys.argv else from_feed()
+    print(f"{len(new)} technology cards read from the feed")
     merged = {x["id"]: x for x in old + new if clean(x)}
     items = sorted(merged.values(), key=lambda x: (x["date"], x["id"]), reverse=True)[:KEEP]
     if not items:

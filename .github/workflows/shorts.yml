@@ -42,3 +42,4 @@ jobs:
             sshpass -p "$SSH_PASS" scp $OPTS -P 65002 home.orig.html $R:/home/u114546712/backups/ftech/index-before-shorts-$(date +%Y%m%d-%H%M%S).html
             sshpass -p "$SSH_PASS" scp $OPTS -P 65002 home.html $R:$ROOT/index.html
           fi
+          echo "Home page Shorts links: $(sshpass -p "$SSH_PASS" ssh $OPTS -p 65002 $R "grep -o 'href=\"/shorts/\"' $ROOT/index.html | wc -l")"
