@@ -1,5 +1,55 @@
 [
  {
+  "id": "2026-12-24-norway-floating-data-centre",
+  "date": "2026-12-24",
+  "headline": "Floating data centre to operate off Norway from 2027",
+  "text": "A floating data centre is due to operate off Norway in 2027, according to Euronews, which describes it as one of the world's first. The project is backed by around €850,000 in Norwegian state funding, and its developers say it aims to bring down the costs of offshore wind and data centre infrastructure amid surging electricity demand from AI.",
+  "sources": [
+   {
+    "name": "Euronews",
+    "url": "https://www.euronews.com/2026/12/22/one-of-the-worlds-first-floating-data-centres-will-operate-off-norway-in-2027"
+   }
+  ],
+  "photo": null,
+  "credit": ""
+ },
+ {
+  "id": "2026-12-24-bsnl-new-chairman",
+  "date": "2026-12-24",
+  "headline": "Industry executive appointed to lead India's state telecom operator BSNL",
+  "text": "India's government has appointed Tarun Chhabra, a former head of Nokia in India, as chairman and managing director of state-run telecom operator BSNL for three years, according to The Hindu BusinessLine and Mint. Mint describes it as the first time a private-sector industry executive has been chosen to lead the operator, which faces subscriber and financial challenges.",
+  "sources": [
+   {
+    "name": "The Hindu BusinessLine",
+    "url": "https://www.thehindubusinessline.com/news/nokias-ex-country-head-tarun-chhabra-appointed-cmd-of-bsnl-first-industry-executive-to-head-psu/article71848232.ece"
+   },
+   {
+    "name": "Mint",
+    "url": "https://www.livemint.com/companies/news/who-is-tarun-chhabra-former-nokia-india-head-appointed-bsnl-chairman-and-managing-director-for-three-years-11798010890784.html"
+   }
+  ],
+  "photo": null,
+  "credit": ""
+ },
+ {
+  "id": "2026-12-24-asic-offline-christmas",
+  "date": "2026-12-24",
+  "headline": "Australian regulator and agencies go offline over Christmas to cut cyber risk",
+  "text": "Australia's corporate regulator ASIC and other government agencies and portals will shut down systems over the Christmas period to reduce the risk of a cybersecurity incident while staffing levels are low, according to ABC News Australia. Separately, RNZ reports that New Zealand rural insurer FMG temporarily deactivated its online platform as a precaution after a cyber attack affected some client information.",
+  "sources": [
+   {
+    "name": "ABC News Australia",
+    "url": "https://www.abc.net.au/news/2026-12-23/asic-government-agencies-offline-cyber-attack-holiday/107531722"
+   },
+   {
+    "name": "RNZ",
+    "url": "https://www.rnz.co.nz/news/business/3318894/rural-insurer-fmg-hit-by-cyber-attack"
+   }
+  ],
+  "photo": null,
+  "credit": ""
+ },
+ {
   "id": "2026-12-23-us-congress-chip-export-bill",
   "date": "2026-12-23",
   "headline": "US Congress passes AI chip export curbs; China and EU react",
@@ -300,52 +350,6 @@
    {
     "name": "BBC News",
     "url": "https://www.bbc.co.uk/news/articles/ckedq7xpxql7o?at_medium=RSS&at_campaign=rss"
-   }
-  ],
-  "photo": null,
-  "credit": ""
- },
- {
-  "id": "2026-12-15-indigo-azure-outage-cancellations",
-  "date": "2026-12-15",
-  "headline": "IndiGo cancels about 280 flights after Microsoft Azure outage",
-  "text": "IndiGo cancelled about 280 flights after a Microsoft Azure outage affected 51,000 passengers, according to The Hindu BusinessLine. The outlet reports that India's aviation regulator, the DGCA, has asked for a report on the technology disruption, which led to widespread flight cancellations across the airline's network.",
-  "sources": [
-   {
-    "name": "The Hindu BusinessLine",
-    "url": "https://www.thehindubusinessline.com/economy/logistics/indigo-cancels-280-flights-after-microsoft-azure-outage-impacts-51000-passengers/article71814854.ece"
-   }
-  ],
-  "photo": null,
-  "credit": ""
- },
- {
-  "id": "2026-12-14-youtube-audiobooks",
-  "date": "2026-12-14",
-  "headline": "YouTube enters audiobook market, Moneyweb reports",
-  "text": "YouTube is entering the audiobook market in competition with Spotify and Amazon, according to Moneyweb. The outlet reports that the move comes amid concerns among publishers about piracy, copyright protection and the implications of offering books for free, issues that have followed other digital platforms expanding into books and audio.",
-  "sources": [
-   {
-    "name": "Moneyweb",
-    "url": "https://www.moneyweb.co.za/news/international/youtube-enters-audiobook-market-to-take-on-spotify-amazon/"
-   }
-  ],
-  "photo": null,
-  "credit": ""
- },
- {
-  "id": "2026-12-13-ukaea-cybersecurity-incident-contained",
-  "date": "2026-12-13",
-  "headline": "UK Atomic Energy Authority reports contained cybersecurity incident",
-  "text": "The UK Atomic Energy Authority has reported a 'cybersecurity incident', according to Al Jazeera, which says the breach was discovered days ago. The nuclear fusion research agency says the incident is 'contained' and that its facilities remain secure. CNA also reported the incident on Saturday.",
-  "sources": [
-   {
-    "name": "Al Jazeera",
-    "url": "https://www.aljazeera.com/news/2026/12/12/uk-atomic-energy-authority-hit-by-cybersecurity-incident?traffic_source=rss"
-   },
-   {
-    "name": "CNA",
-    "url": "https://www.channelnewsasia.com/business/uk-atomic-energy-authority-hit-cyber-incident-6712016"
    }
   ],
   "photo": null,
