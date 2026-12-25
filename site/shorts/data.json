@@ -1,5 +1,55 @@
 [
  {
+  "id": "2026-12-25-sk-hynix-10bn-ai",
+  "date": "2026-12-25",
+  "headline": "SK Hynix says it will invest $10 billion in AI and chips",
+  "text": "South Korean chipmaker SK Hynix has said it will invest $10 billion in artificial intelligence and semiconductors, according to The Straits Times. CNA reports the company is looking for growth beyond its core business after record profits driven by demand for AI memory chips. The Straits Times says no details were given on where the money will go.",
+  "sources": [
+   {
+    "name": "The Straits Times",
+    "url": "https://www.straitstimes.com/business/sk-hynix-says-it-will-invest-us10-billion-in-ai-semiconductors"
+   },
+   {
+    "name": "CNA",
+    "url": "https://www.channelnewsasia.com/business/sk-hynix-invest-10-billion-ai-semiconductors-6735011"
+   }
+  ],
+  "photo": null,
+  "credit": ""
+ },
+ {
+  "id": "2026-12-25-matchworks-cyber-attack",
+  "date": "2026-12-25",
+  "headline": "Australian job provider MatchWorks hit by cyber attack",
+  "text": "Employment services provider MatchWorks has been hit by a cyber attack affecting 25,000 clients, according to ABC News Australia. The broadcaster reports that some information suggests unauthorised access to client Centrelink payment and health information, and describes the company as the latest organisation caught in a data breach.",
+  "sources": [
+   {
+    "name": "ABC News Australia",
+    "url": "https://www.abc.net.au/news/2026-12-24/matchworks-data-cyber-attack-centrelink-medical-information/107535870"
+   }
+  ],
+  "photo": null,
+  "credit": ""
+ },
+ {
+  "id": "2026-12-25-dutch-court-meta-glasses",
+  "date": "2026-12-25",
+  "headline": "Dutch court orders Meta to halt smart-glasses sales in Netherlands",
+  "text": "CNA reports that a Dutch court has ordered Meta to halt sales of its smart glasses in the Netherlands. The Japan Times separately reported that the devices had drawn a privacy backlash, with digital rights groups concerned they could be used to film women or children secretly and to collect data on bystanders.",
+  "sources": [
+   {
+    "name": "CNA",
+    "url": "https://www.channelnewsasia.com/business/dutch-court-orders-meta-halt-sales-smart-glasses-in-netherlands-6736061"
+   },
+   {
+    "name": "The Japan Times",
+    "url": "https://www.japantimes.co.jp/business/2026/12/24/tech/meta-glasses-dutch-ban-privacy/"
+   }
+  ],
+  "photo": null,
+  "credit": ""
+ },
+ {
   "id": "2026-12-24-norway-floating-data-centre",
   "date": "2026-12-24",
   "headline": "Floating data centre to operate off Norway from 2027",
@@ -296,60 +346,6 @@
    {
     "name": "CNBC",
     "url": "https://www.cnbc.com/2026/12/15/tesla-eu-assisted-driving.html"
-   }
-  ],
-  "photo": null,
-  "credit": ""
- },
- {
-  "id": "2026-12-16-openai-skydive-mac-agent",
-  "date": "2026-12-16",
-  "headline": "OpenAI's Skydive lets ChatGPT operate a Mac, outlets report",
-  "text": "OpenAI has launched a feature called Skydive that lets ChatGPT see, click and operate a user's Mac, according to The Hindu BusinessLine. The outlet says the launch signals a shift towards AI agents that perform computer tasks, raising questions about access, control and user safety. CNA has also published an explainer on the feature.",
-  "sources": [
-   {
-    "name": "The Hindu BusinessLine",
-    "url": "https://www.thehindubusinessline.com/info-tech/openais-skydive-explained-how-it-lets-chatgpt-see-click-and-operate-your-mac/article71820039.ece"
-   },
-   {
-    "name": "CNA",
-    "url": "https://www.channelnewsasia.com/business/explainer-what-openais-skydive-and-how-does-it-let-chatgpt-run-your-computer-6718826"
-   }
-  ],
-  "photo": null,
-  "credit": ""
- },
- {
-  "id": "2026-12-16-nsw-ai-cyber-attacks-police",
-  "date": "2026-12-16",
-  "headline": "NSW police say AI is driving record cyber attacks, ABC reports",
-  "text": "Police in New South Wales say cyber attacks have reached an unprecedented level because of AI, according to ABC News Australia. The outlet reports that authorities warned the frequency and scale of data breaches by attackers has significantly increased in the state and across Australia, with legal aid services among the bodies referenced in the coverage.",
-  "sources": [
-   {
-    "name": "ABC News Australia",
-    "url": "https://www.abc.net.au/news/2026-12-16/nsw-ai-threat-legal-aid-nsw-police-cyber-attack/107505080"
-   }
-  ],
-  "photo": null,
-  "credit": ""
- },
- {
-  "id": "2026-12-15-meta-apps-outage-restored",
-  "date": "2026-12-15",
-  "headline": "Instagram, Facebook and WhatsApp restored after widespread outage",
-  "text": "Instagram, Facebook and WhatsApp were restored after a widespread outage on Monday, according to Al Jazeera. The outlet reports that over 40,000 users flagged problems on Downdetector. CNBC says images could not be sent via WhatsApp, while the BBC reports that a Meta spokesperson said the issues were resolved as quickly as possible and apologised to users.",
-  "sources": [
-   {
-    "name": "Al Jazeera",
-    "url": "https://www.aljazeera.com/economy/2026/12/14/instagram-facebook-whatsapp-restored-after-a-widespread-outage-hit-users?traffic_source=rss"
-   },
-   {
-    "name": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/14/facebook-instagram-down-meta-outage.html"
-   },
-   {
-    "name": "BBC News",
-    "url": "https://www.bbc.co.uk/news/articles/ckedq7xpxql7o?at_medium=RSS&at_campaign=rss"
    }
   ],
   "photo": null,
