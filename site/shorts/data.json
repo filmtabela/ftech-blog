@@ -1,5 +1,23 @@
 [
  {
+  "id": "2026-12-27-infosys-tcs-h1b",
+  "date": "2026-12-27",
+  "headline": "Infosys and TCS H-1B registrations fall over 90%, reports say",
+  "text": "Infosys secured 2,108 initial H-1B employment approvals in FY26, up from 263 a year earlier, while Tata Consultancy Services received 1,557 against 846, according to The Hindu BusinessLine. The Hindu BusinessLine and The Economic Times both report that registrations at the two companies plunged by more than 90%.",
+  "sources": [
+   {
+    "name": "The Hindu BusinessLine",
+    "url": "https://www.thehindubusinessline.com/info-tech/infosys-tcs-new-h-1b-approvals-jump-in-fy26-but-registrations-plunge-over-90/article71858633.ece"
+   },
+   {
+    "name": "The Economic Times",
+    "url": "https://economictimes.indiatimes.com/nri/work/infosys-tcs-see-us-h-1b-approvals-rise-but-registrations-plunge-after-100000-fee/articleshow/137058073.cms"
+   }
+  ],
+  "photo": null,
+  "credit": ""
+ },
+ {
   "id": "2026-12-25-sk-hynix-10bn-ai",
   "date": "2026-12-25",
   "headline": "SK Hynix says it will invest $10 billion in AI and chips",
@@ -324,28 +342,6 @@
    {
     "name": "CNA",
     "url": "https://www.channelnewsasia.com/business/micron-apple-expand-partnership-85-billion-deal-us-made-memory-chips-6720786"
-   }
-  ],
-  "photo": null,
-  "credit": ""
- },
- {
-  "id": "2026-12-16-tesla-eu-assisted-driving",
-  "date": "2026-12-16",
-  "headline": "Tesla wins EU-wide approval for its driver-assistance software, outlets report",
-  "text": "Tesla has won European Union approval for its self-driving software across 27 countries, according to The Hindu BusinessLine. France 24 reports that a qualified majority of member states backed the system and that Tesla changed the software's name from \"Full Self-Driving\" to \"Assisted Driving\". CNBC says Tesla stated that EU countries had voted in favour.",
-  "sources": [
-   {
-    "name": "The Hindu BusinessLine",
-    "url": "https://www.thehindubusinessline.com/news/world/tesla-wins-eu-approval-for-self-driving-software-in-27-countries/article71820042.ece"
-   },
-   {
-    "name": "France 24",
-    "url": "https://www.france24.com/en/tv-shows/business/20261215-tesla-s-self-driving-system-wins-eu-wide-approval"
-   },
-   {
-    "name": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/15/tesla-eu-assisted-driving.html"
    }
   ],
   "photo": null,
