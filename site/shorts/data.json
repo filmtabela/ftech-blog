@@ -1,5 +1,55 @@
 [
  {
+  "id": "2026-12-28-sk-hynix-hbm4e-production",
+  "date": "2026-12-28",
+  "headline": "SK Hynix starts HBM4E chip production, reports say",
+  "text": "SK Hynix has started production of its HBM4E chips, according to The Straits Times and CNA. CNA reports the company said the next-generation high-bandwidth memory offers major gains in performance and power efficiency, helping AI processors handle complex workloads faster. The Straits Times notes that SK Hynix and Samsung are both major suppliers of critical components for AI data centres.",
+  "sources": [
+   {
+    "name": "The Straits Times",
+    "url": "https://www.straitstimes.com/business/sk-hynix-starts-hbm4e-chip-production-as-samsung-rivalry-intensifies"
+   },
+   {
+    "name": "CNA",
+    "url": "https://www.channelnewsasia.com/east-asia/sk-hynix-nvidia-supplier-chip-samsung-rivalry-data-centres-6737946"
+   }
+  ],
+  "photo": null,
+  "credit": ""
+ },
+ {
+  "id": "2026-12-28-perth-ai-freeway-cameras",
+  "date": "2026-12-28",
+  "headline": "Perth AI freeway cameras capture more than 2,600 drivers in two weeks",
+  "text": "New AI cameras along Perth's Mitchell Freeway captured more than 2,600 motorists breaking road rules during the first two weeks of December, according to ABC News Australia. The broadcaster's report is based on the early period of operation of the cameras, and the figure covers only those first two weeks of the month.",
+  "sources": [
+   {
+    "name": "ABC News Australia",
+    "url": "https://www.abc.net.au/news/2026-12-27/new-mitchell-freeway-ai-cameras-fine-drivers-/107539074"
+   }
+  ],
+  "photo": null,
+  "credit": ""
+ },
+ {
+  "id": "2026-12-28-ai-hack-chinese-payment-firms",
+  "date": "2026-12-28",
+  "headline": "AI-powered hack hits over 50 Chinese payment firms, reports say",
+  "text": "More than 50 Chinese payment firms were hit by an AI-powered hack, according to CNA, citing financial news outlet Caixin. CNA describes it as the first such case in mainland China since a global surge in AI-assisted attacks on financial systems began in late September. The Hindu BusinessLine reports that attackers altered code and ordered bank transfers, and at least one company lost several million yuan.",
+  "sources": [
+   {
+    "name": "CNA",
+    "url": "https://www.channelnewsasia.com/east-asia/ai-hack-50-chinese-payment-firms-6738096"
+   },
+   {
+    "name": "The Hindu BusinessLine",
+    "url": "https://www.thehindubusinessline.com/info-tech/ai-powered-hack-hits-over-50-chinese-payment-firms/article71861368.ece"
+   }
+  ],
+  "photo": null,
+  "credit": ""
+ },
+ {
   "id": "2026-12-27-infosys-tcs-h1b",
   "date": "2026-12-27",
   "headline": "Infosys and TCS H-1B registrations fall over 90%, reports say",
@@ -296,52 +346,6 @@
    {
     "name": "The Straits Times",
     "url": "https://www.straitstimes.com/business/samsung-to-spend-up-to-us133-billion-to-expand-us-chipmaking-operations"
-   }
-  ],
-  "photo": null,
-  "credit": ""
- },
- {
-  "id": "2026-12-18-nz-privacy-breach-reports",
-  "date": "2026-12-18",
-  "headline": "New Zealand sees tenfold rise in serious privacy breach reports",
-  "text": "Ten times as many serious harm privacy breaches have been reported in New Zealand this year, Privacy Commissioner Michael Webster has said, according to RNZ. The broadcaster reports the Privacy Commission is facing a large increase in complaints as businesses deal with cyber attacks.",
-  "sources": [
-   {
-    "name": "RNZ",
-    "url": "https://www.rnz.co.nz/news/business/3251068/privacy-commission-faces-massive-increase-in-complaints-as-businesses-battle-cyber-attacks"
-   }
-  ],
-  "photo": null,
-  "credit": ""
- },
- {
-  "id": "2026-12-17-databricks-valuation-236-billion",
-  "date": "2026-12-17",
-  "headline": "Databricks valuation rises to $236 billion, CNA reports",
-  "text": "Databricks has seen its valuation rise by about a fourth in four months to $236 billion, according to Channel NewsAsia. The outlet's report, published on 16 December, gives the headline valuation but its summary does not set out the terms of any funding round or name the investors involved.",
-  "sources": [
-   {
-    "name": "CNA",
-    "url": "https://www.channelnewsasia.com/business/databricks-valuation-rises-fourth-in-four-months-236-billion-6720701"
-   }
-  ],
-  "photo": null,
-  "credit": ""
- },
- {
-  "id": "2026-12-17-apple-micron-memory-deal",
-  "date": "2026-12-17",
-  "headline": "Apple and Micron announce memory chip deal, outlets report",
-  "text": "Apple has announced a deal with Micron worth $8.5 billion, according to CNBC. The report says Micron will manufacture specialist memory for Apple's cellular modems at its facility in Virginia. Channel NewsAsia also reports the agreement as an expansion of the partnership between the two companies, with the memory chips made in the United States.",
-  "sources": [
-   {
-    "name": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/16/apple-micron-memory-deal.html"
-   },
-   {
-    "name": "CNA",
-    "url": "https://www.channelnewsasia.com/business/micron-apple-expand-partnership-85-billion-deal-us-made-memory-chips-6720786"
    }
   ],
   "photo": null,
