@@ -1,5 +1,27 @@
 [
  {
+  "id": "2026-12-29-us-chip-export-bill",
+  "date": "2026-12-29",
+  "headline": "Trump to let AI chip export bill become law without his signature",
+  "text": "CNBC reports that President Donald Trump will neither sign nor veto a bill tightening chip export controls. Under the process CNBC describes, legislation becomes law automatically if it is not signed or vetoed within 10 days of reaching the president. The BBC says Mr Trump argued the measure would damage the US relationship with China.",
+  "sources": [
+   {
+    "name": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html"
+   },
+   {
+    "name": "BBC News",
+    "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "name": "The Guardian",
+    "url": "https://www.theguardian.com/us-news/2026/dec/27/trump-chip-export-sales-china-legislation"
+   }
+  ],
+  "photo": null,
+  "credit": ""
+ },
+ {
   "id": "2026-12-28-sk-hynix-hbm4e-production",
   "date": "2026-12-28",
   "headline": "SK Hynix starts HBM4E chip production, reports say",
@@ -328,24 +350,6 @@
    {
     "name": "ABC News Australia",
     "url": "https://www.abc.net.au/news/2026-12-18/amp-confirms-cyber-attack-affecting-nearly-5000-people/107518942"
-   }
-  ],
-  "photo": null,
-  "credit": ""
- },
- {
-  "id": "2026-12-18-samsung-texas-133bn",
-  "date": "2026-12-18",
-  "headline": "Samsung lifts planned US chip investment to $133 billion",
-  "text": "Samsung has raised its planned spending on US chipmaking to $133 billion, according to CNBC, which says the plan includes three more chip plants in Texas. The Straits Times also reports the figure, noting the company has operated in Texas for more than 30 years. Reports link the expansion to strong demand for advanced semiconductors used in artificial intelligence.",
-  "sources": [
-   {
-    "name": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/16/samsung-texas-chip-fab-expansion.html"
-   },
-   {
-    "name": "The Straits Times",
-    "url": "https://www.straitstimes.com/business/samsung-to-spend-up-to-us133-billion-to-expand-us-chipmaking-operations"
    }
   ],
   "photo": null,
