@@ -1,5 +1,23 @@
 [
  {
+  "id": "2026-12-31-oracle-openai-chips",
+  "date": "2026-12-31",
+  "headline": "Report: Oracle lines up funding tied to custom OpenAI chips",
+  "text": "CNBC, citing a report by The Information, says Oracle has lined up up to $15.7 billion from Broadcom in connection with custom OpenAI chips. The report says Oracle could buy the processors and lease them to OpenAI, potentially reducing its reliance on Nvidia for inference. CNA, also citing The Information, described Oracle as borrowing up to $16 billion.",
+  "sources": [
+   {
+    "name": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html"
+   },
+   {
+    "name": "CNA",
+    "url": "https://www.channelnewsasia.com/business/oracle-borrowing-up-16-billion-buy-openais-jalapeno-chips-information-reports-6742331"
+   }
+  ],
+  "photo": null,
+  "credit": ""
+ },
+ {
   "id": "2026-12-29-us-chip-export-bill",
   "date": "2026-12-29",
   "headline": "Trump to let AI chip export bill become law without his signature",
@@ -336,20 +354,6 @@
    {
     "name": "CNA",
     "url": "https://www.channelnewsasia.com/business/india-watchdog-social-media-curbs-children-6726906"
-   }
-  ],
-  "photo": null,
-  "credit": ""
- },
- {
-  "id": "2026-12-19-amp-bank-cyber-attack",
-  "date": "2026-12-19",
-  "headline": "AMP Bank says cyber attack affected nearly 5,000 people",
-  "text": "Nearly 5,000 people have been affected by a cyber attack on AMP Bank, according to ABC News Australia, which says their data was leaked. The outlet describes the Australian financial services firm as the latest of several Australian businesses targeted by cybercriminals, and reports that the bank has confirmed the incident.",
-  "sources": [
-   {
-    "name": "ABC News Australia",
-    "url": "https://www.abc.net.au/news/2026-12-18/amp-confirms-cyber-attack-affecting-nearly-5000-people/107518942"
    }
   ],
   "photo": null,
