@@ -1,5 +1,23 @@
 [
  {
+  "id": "2027-01-01-california-youth-social-media-law",
+  "date": "2027-01-01",
+  "headline": "Judge refuses to block California youth social media law",
+  "text": "A federal judge has rejected a bid by Google, Meta and TikTok to block California from enforcing a new state law aimed at curbing excessive social media use by children and teens, according to The Guardian. The 61-page order clears the way for limits on 'psychologically exploitative features' to take effect on 1 January.",
+  "sources": [
+   {
+    "name": "The Guardian",
+    "url": "https://www.theguardian.com/technology/2026/dec/30/california-social-media-law-meta-google-tiktok"
+   },
+   {
+    "name": "CNA",
+    "url": "https://www.channelnewsasia.com/business/judge-rejects-google-meta-tiktok-bid-block-california-youth-social-media-law-6743866"
+   }
+  ],
+  "photo": null,
+  "credit": ""
+ },
+ {
   "id": "2026-12-31-oracle-openai-chips",
   "date": "2026-12-31",
   "headline": "Report: Oracle lines up funding tied to custom OpenAI chips",
@@ -336,24 +354,6 @@
    {
     "name": "Sky News",
     "url": "https://news.sky.com/story/metas-legal-challenge-against-ofcom-fails-13625228"
-   }
-  ],
-  "photo": null,
-  "credit": ""
- },
- {
-  "id": "2026-12-20-india-draft-child-social-media",
-  "date": "2026-12-20",
-  "headline": "India's draft rules curb, not ban, children's social media",
-  "text": "India's watchdog has proposed draft rules that stop short of a social media ban for children, according to The Hindu BusinessLine. The proposals would demand age checks, restricted feeds and limited artificial intelligence tools for young users. CNA notes that, if adopted, India would join a growing number of countries attempting to curb children's access to social media.",
-  "sources": [
-   {
-    "name": "The Hindu BusinessLine",
-    "url": "https://www.thehindubusinessline.com/info-tech/india-watchdog-proposes-social-media-curbs-not-ban-for-children/article71834381.ece"
-   },
-   {
-    "name": "CNA",
-    "url": "https://www.channelnewsasia.com/business/india-watchdog-social-media-curbs-children-6726906"
    }
   ],
   "photo": null,
